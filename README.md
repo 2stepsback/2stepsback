@@ -1,4 +1,4 @@
-## Hi, I'm Tymur
+## Hi, I'm Timur
 
 Aspiring front-end developer and UI designer. Learning HTML, CSS, JavaScript and Figma.
 
