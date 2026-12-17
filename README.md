@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, I'm Tymur
+
+Aspiring front-end developer and UI designer. Learning HTML, CSS, JavaScript and Figma.
+
+- Currently building: an online store as my portfolio project
+- Projects: [my-first-site](https://github.com/2stepsback/my-first-site-2)
+- Contact: [LinkedIn](https://www.linkedin.com/in/timur-t-96bb18339/)
 
 <!--
 **2stepsback/2stepsback** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
